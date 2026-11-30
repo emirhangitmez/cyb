@@ -8,7 +8,7 @@ Fabrikanın iç ağındaki bir bilgisayarda çalışır; diğer bilgisayarlardan
 - [x] **1. adım:** Giriş sistemi ve admin paneli (kişiler, görevler, atölyeler)
 - [x] **2. adım:** Vardiya defteri (arıza kayıtları, postabaşı, notlar, devreden işler)
 - [x] **3. adım:** İş istekleri ve görevler (atama, süre, otomatik yenilenen liste, bildirim)
-- [ ] **4. adım:** Sunucu kurulumu, otomatik yedek, kullanım kılavuzu
+- [x] **4. adım:** Sunucu kurulumu, otomatik yedek, kullanım kılavuzu
 
 ## Admin paneli
 
@@ -46,7 +46,16 @@ Admin (`/panel/`) şunları yönetir:
 - Üstteki 🔔 zil 15 saniyede bir kontrol edilir; yeni bildirim gelince sağ altta kısa bir uyarı çıkar.
 - Her işin altında geçmiş ve not alanı vardır.
 
+## Sunucu kurulumu
+
+Ayrıntılı anlatım: **[KULLANIM_KILAVUZU.md](KULLANIM_KILAVUZU.md)** (5. ve 6. bölüm).
+
+Kısaca: Python 3.11+ kurun, klasörü `C:\VardiyaTakip` gibi sabit bir yere kopyalayın, `sunucu_kurulum.bat` dosyasını **yönetici olarak** çalıştırın. Sunucu Waitress ile 8000 portunda çalışır, Windows açılışında kendiliğinden başlar ve her gece 02:00'de `yedekler` klasörüne yedek alır (son 30 gün).
+
 ## Bilgisayarda deneme (Windows)
+
+En kolayı: `kurulum.bat` sonra `baslat.bat` (veya VS Code'da `vardiya-takip.code-workspace` dosyasını açıp görevleri kullanın).
+
 
 Python 3.11 veya üstü kurulu olmalı.
 

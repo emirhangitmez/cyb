@@ -25,6 +25,7 @@
     "tasks": [
       { "label": "1) Kurulum (ilk sefer)", "type": "shell", "command": "${workspaceFolder}/kurulum.bat", "problemMatcher": [] },
       { "label": "2) Uygulamayı başlat", "type": "shell", "command": "${workspaceFolder}/baslat.bat", "problemMatcher": [], "isBackground": true },
+      { "label": "Yedek al", "type": "shell", "command": "venv\\Scripts\\python.exe manage.py yedekle", "problemMatcher": [] },
       { "label": "Testleri çalıştır", "type": "shell", "command": "venv\\Scripts\\python.exe manage.py test", "problemMatcher": [] }
     ]
   }

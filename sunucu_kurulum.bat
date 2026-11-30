@@ -10,7 +10,7 @@ if errorlevel 1 (
 )
 
 echo [1/6] Python kontrol ediliyor...
-where python >nul 2>nul || (echo Python bulunamadi. python.org adresinden Python 3.11+ kurun, "Add to PATH" isaretli olsun. & pause & exit /b 1)
+python --version >nul 2>nul || (echo Python bulunamadi. python.org adresinden Python 3.11+ kurun, "Add to PATH" isaretli olsun. & pause & exit /b 1)
 
 echo [2/6] Gerekli paketler kuruluyor...
 if not exist venv python -m venv venv
